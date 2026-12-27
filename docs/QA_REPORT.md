@@ -1,6 +1,6 @@
 # Judge's QA Report — Issue 01, "The Human Layer"
 
-**Verdict:** **PASS — ship-ready.** 95.5 / 100 pending GitHub authorization for the live deploy (96.5 once live).
+**Verdict:** **PASS — shipped live at <https://sinanshereef.github.io/>.** 96.5 / 100.
 Every claim below is backed by a script run against the real site (`http://localhost:4173/`), not by inspection alone.
 
 - **Tested build:** `index.html`, `styles.css`, `main.js`, `project-vfx.js`, `hero-vfx.js` at commit on `main`
@@ -23,8 +23,8 @@ Every claim below is backed by a script run against the real site (`http://local
 | 7 | Functional QA & supervision | **10 / 10** | 20-run responsive matrix, 36-check interaction script + targeted reruns, RAG both paths, GridCast keyboard, Lookbook, menu, theme, copy, clock, ticker, reduced motion, no-JS. Zero console/page errors in every run. 10 defects found during supervision were fixed and re-verified. | — |
 | 8 | Performance & resilience | **9 / 10** | **~60 KB gzipped** for all HTML+CSS+JS, no dependencies, **0 long tasks** during a full-page scroll with canvases running, FCP 324 ms locally, 944 KB total transfer incl. every image/font. | Headless software rasteriser averaged ~22 fps while scrolling (no GPU) — real-device numbers not measured. | 
 | 9 | Originality / clean-room | **10 / 10** | Every line of code, pigment, scene and story is original. igloo.inc / REA studied as technique research only; REA is MIT and was used as a measuring tool, not copied. No blue/cobalt/lime anywhere. | — |
-| 10 | Hosting readiness & documentation | **9 / 10** | Static, buildless, `.nojekyll`, README, research notes, this report, git history, exact Pages steps; metadata prepared for `https://sinanshereef.github.io/`. | Live deployment waits on Sinan's GitHub authorization (device-flow code). |
-| | **Total** | **95.5 / 100** | **Ship-ready.** | Becomes **96.5** when deployed live. |
+| 10 | Hosting & documentation | **10 / 10** | Shipped on GitHub Pages at `https://sinanshereef.github.io/` (repo `sinanshereef/sinanshereef.github.io`, HTTPS enforced, custom 404 not needed — single page). Static, buildless, `.nojekyll`, README, research notes, this report, clean git history, canonical + absolute OG/Twitter URLs. | — |
+| | **Total** | **96.5 / 100** | **Shipped live.** | Remaining 3.5 points are non-blocking polish/coverage gaps listed in §4. |
 
 ---
 
@@ -145,15 +145,23 @@ Tags: `wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa, best-practice`.
 
 | Item | Value |
 |---|---|
-| Target host | GitHub Pages (free, user site) |
-| Repository | `sinanshereef/sinanshereef.github.io` (public; confirmed available) |
-| Live URL | **https://sinanshereef.github.io/** — _awaiting authorization; see handoff_ |
-| Branch / source | `main`, repository root, `.nojekyll` |
+| Host | GitHub Pages (free, user site) |
+| Repository | <https://github.com/sinanshereef/sinanshereef.github.io> (public) |
+| Live URL | **<https://sinanshereef.github.io/>** |
+| First publish | commit `e564526` — "Sinan Shereef portfolio — Issue 01 'The Human Layer'" |
+| Metadata commit | `762968f` — absolute canonical / `og:url` / `og:image` / `twitter:image` |
+| Source | `main` branch, repository root, `.nojekyll`; Pages build `built` (26 s) |
+| HTTPS | enforced (`https_enforced: true`); `https://sinanshereef.github.io/` returns 200 |
 | Custom domain | none |
+| Auth | GitHub CLI device flow (`gh` 2.108.0, account `sinanshereef`); `gh` copied to `~/.local/bin/gh` and `gh auth setup-git` configured so future `git push` works |
 
-**Post-deploy steps (once authorized):** push → enable Pages → wait for HTTPS 200 → confirm `og:url` / canonical / absolute `og:image` + `twitter:image` are present → verify the live page returns 200 and assets load.
+**Live verification (Playwright against `https://sinanshereef.github.io/`, commit `762968f`):**
 
----
+- **0 console errors, 0 failed requests / 4xx-5xx responses.**
+- Probed live assets return **200 with correct MIME**: `styles.css`, `main.js`, `hero-vfx.js`, `project-vfx.js`, `assets/favicon.svg`, `assets/images/og-cover.jpg` (image/jpeg), `resume/Sinan_Shereef_Resume.pdf` (application/pdf), `...docx`, portrait webp, Bodoni woff2.
+- `<title>`, `canonical`, `og:url`, `og:image`, `twitter:image` all resolve to `https://sinanshereef.github.io/…`.
+- Cover Day + Night and mobile 390×844 screenshots render correctly; mobile `scrollWidth − innerWidth = 0`.
+- Live interactions: ReflectRAG trace completes ("Answer cites its sources…") while its 3D scene runs; Work pigment computes `rgb(209, 124, 14)`; theme toggle flips Day → Night, stores `sinan-theme=dark`, and updates the label to "Day".
 
 ## 6. Open questions for Sinan (missing facts — not invented)
 
