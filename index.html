@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en" class="no-js" data-section="cover">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinan Shereef — AI / ML Engineer | AI that shows its work</title>
+  <meta name="description" content="Sinan Shereef is an AI/ML engineer in Kerala, India, building self-correcting RAG agents, tokenizer-cost MCP tools, QLoRA fine-tunes and FastAPI ML services. Currently an AI Intern at Saasvaap Techies.">
+  <meta name="author" content="Sinan Shereef">
+  <meta name="theme-color" content="#f1e9dc" id="meta-theme-color">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sinan Shereef — AI that shows its work.">
+  <meta property="og:description" content="AI/ML engineer building grounded RAG systems, MCP tools, efficient fine-tunes and ML APIs. Currently an AI Intern at Saasvaap Techies.">
+  <meta property="og:image" content="assets/images/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sinan Shereef — AI / ML Engineer. AI that shows its work. Editorial cover with portrait.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sinan Shereef — AI that shows its work.">
+  <meta name="twitter:description" content="AI/ML engineer building grounded RAG systems, MCP tools, efficient fine-tunes and ML APIs.">
+  <meta name="twitter:image" content="assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Sinan Shereef — AI / ML Engineer. AI that shows its work.">
+  <!-- After deploying, make og:image and twitter:image absolute (https://your-domain/assets/images/og-cover.jpg)
+       and add <meta property="og:url" content="https://your-domain/"> plus <link rel="canonical" href="https://your-domain/">. -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/bodoni-moda-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/portrait-studio-cutout.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.replace('no-js', 'js');
+      var t = null;
+      try { t = localStorage.getItem('sinan-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <!-- Preloader (auto-dismisses; never blocks without JS) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__top mono"><span>Portfolio — Issue 01</span><span class="preloader__mid">AI / ML Engineer</span><span>Kerala, India</span></div>
+    <div class="preloader__center"><span class="preloader__word">Sinan <em>Shereef</em></span></div>
+    <div class="preloader__bottom">
+      <span class="mono">Warming up the darkroom</span>
+      <span class="preloader__track"><i id="preloader-bar"></i></span>
+      <span class="mono" id="preloader-count">00</span>
+    </div>
+  </div>
+  <noscript><style>.preloader{display:none!important}</style></noscript>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Sinan Shereef Issue 01 — back to top">
+        <span class="brand__glyph" aria-hidden="true"><i></i></span>
+        <span class="brand__name">Sinan <em>Shereef</em></span>
+        <span class="brand__sub mono">Issue 01</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="#work" data-nav="work">Work</a>
+        <a class="nav__link" href="#about" data-nav="about">Story</a>
+        <a class="nav__link" href="#lookbook" data-nav="lookbook">Lookbook</a>
+        <a class="nav__link" href="#experience" data-nav="experience">Credits</a>
+        <a class="nav__link" href="#contact" data-nav="contact">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to Night edition">
+          <span class="theme-toggle__icon" aria-hidden="true">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.3M12 19.1v2.3M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.6 12h2.3M19.1 12h2.3M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></svg>
+          </span>
+          <span class="theme-toggle__label" id="theme-label">Night</span>
+        </button>
+        <a class="btn btn--ember btn--sm header__cv" href="resume/Sinan_Shereef_Resume.pdf" download="Sinan_Shereef_Resume.pdf">
+          <span>Résumé</span>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3.2-3.2M8 10 4.8 6.8M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-btn" id="menu-open" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-controls="menu-dialog"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile / full-screen menu -->
+  <dialog class="menu-dialog" id="menu-dialog" aria-label="Site navigation">
+    <div class="menu-dialog__head">
+      <span class="brand__name">Sinan <em>Shereef</em></span>
+      <button class="menu-btn menu-btn--close" id="menu-close" type="button" aria-label="Close menu"><span></span><span></span></button>
+    </div>
+    <nav class="menu-dialog__nav" aria-label="Menu">
+      <a href="#work"><span class="mono">01</span><strong>Work</strong><em>Selected systems</em></a>
+      <a href="#about"><span class="mono">02</span><strong>Story</strong><em>Reliable is a feature</em></a>
+      <a href="#lookbook"><span class="mono">03</span><strong>Lookbook</strong><em>Off the clock</em></a>
+      <a href="#experience"><span class="mono">04</span><strong>Credits</strong><em>Track record &amp; toolkit</em></a>
+      <a href="#contact"><span class="mono">05</span><strong>Contact</strong><em>Open channel</em></a>
+    </nav>
+    <div class="menu-dialog__foot">
+      <a class="btn btn--ember" href="resume/Sinan_Shereef_Resume.pdf" download="Sinan_Shereef_Resume.pdf"><span>Download résumé</span><span class="btn__arrow" aria-hidden="true">↓</span></a>
+      <div class="menu-dialog__links">
+        <a href="https://github.com/sinanshereef" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/sinanshereef" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="mailto:sinanshareeff@gmail.com">Email ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <!-- ============================================================
+         COVER
+         ============================================================ -->
+    <section class="cover" id="home" aria-label="Cover">
+      <div class="cover__bg" aria-hidden="true">
+        <img class="cover__bg-img" src="assets/images/backdrop-gaze.webp" width="1120" height="1440" alt="" fetchpriority="high">
+        <span class="cover__glow"></span>
+      </div>
+      <canvas class="cover__dust" id="dust-canvas" aria-hidden="true"></canvas>
+
+      <div class="cover__inner container">
+        <h1 class="cover__mast" id="hero-title">
+          <span class="sr-only">Sinan Shereef — AI / ML Engineer. AI that shows its work.</span>
+          <span class="cover__mast-line" aria-hidden="true"><span class="cover__mast-word">Sinan</span></span>
+          <span class="cover__mast-line cover__mast-line--sub" aria-hidden="true"><span class="cover__mast-sub">Shereef</span></span>
+        </h1>
+
+        <div class="cover__copy">
+          <p class="cover__kicker mono"><i class="pulse-dot" aria-hidden="true"></i><span>Open to AI / ML roles</span><span class="cover__kicker-sep" aria-hidden="true">/</span><span>Kerala, India</span></p>
+          <p class="cover__tagline">AI that <em>shows its work.</em></p>
+          <p class="cover__lede">I’m Sinan — an AI / ML engineer building grounded RAG agents, tokenizer-cost MCP tools, efficient fine-tunes and ML APIs that show their work. Currently an AI Intern at Saasvaap Techies.</p>
+          <div class="cover__actions">
+            <a class="btn btn--ember magnetic" href="#work"><span>Explore the work</span><span class="btn__arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn--ghost magnetic" href="resume/Sinan_Shereef_Resume.pdf" download="Sinan_Shereef_Resume.pdf"><span>Download résumé</span><span class="btn__meta mono">PDF</span></a>
+          </div>
+        </div>
+
+        <div class="cover__figure" id="cover-figure">
+          <div class="cover__sun" aria-hidden="true">
+            <i class="cover__sun-aura"></i><i class="cover__sun-disc"></i><i class="cover__sun-ring"></i>
+          </div>
+
+          <svg class="cover__seal" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="seal-arc" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <circle cx="100" cy="100" r="90" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 7"/>
+            <text><textPath href="#seal-arc" startOffset="0%">AI THAT SHOWS ITS WORK • HUMAN ↔ MACHINE • </textPath></text>
+            <path d="M100 82v36M82 100h36M87 87l26 26M113 87l-26 26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          </svg>
+
+          <div class="model" id="cover-model" data-state="human">
+            <img class="model__img model__human" src="assets/images/portrait-studio-cutout.webp" width="386" height="1084" alt="Sinan Shereef standing in a black suit with one hand on his chin, looking straight at the camera." fetchpriority="high" decoding="async">
+            <div class="model__machine" aria-hidden="true">
+              <img class="model__img" src="assets/images/portrait-studio-machine.webp" width="386" height="1084" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="model__reticle" id="model-reticle" aria-hidden="true">
+              <i class="reticle__ring"></i><i class="reticle__ring reticle__ring--b"></i>
+              <span class="reticle__tag">MACHINE GAZE · THERMAL</span>
+            </div>
+          </div>
+          <div class="model__floor" aria-hidden="true"></div>
+
+          <div class="lens-dock" role="group" aria-label="Machine view controls">
+            <span class="lens-dock__readout"><i class="lens-dock__dot" aria-hidden="true"></i><span id="stage-readout" aria-live="polite">Human view</span></span>
+            <span class="lens-dock__hint" id="reveal-hint">Move your cursor through the portrait</span>
+            <button class="lens-btn" id="lens-toggle" type="button" aria-pressed="false" aria-label="Reveal machine view — see the portrait as the model does"><span class="lens-btn__icon" aria-hidden="true"></span><span id="lens-state">Reveal machine view</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cover__rail cover__rail--left mono" aria-hidden="true">AI / ML Engineer — Kerala, India</div>
+      <div class="cover__rail cover__rail--right mono" aria-hidden="true">Issue 01 · Human ↔ Machine · 2026</div>
+
+      <div class="cover__hud container">
+        <a class="cover__scroll" href="#work"><span class="cover__scroll-line" aria-hidden="true"><i></i></span><span class="mono">Scroll to explore</span></a>
+        <span class="mono cover__hud-now"><i class="pulse-dot" aria-hidden="true"></i>Now — AI Intern @ Saasvaap Techies</span>
+        <span class="mono cover__hud-status"><i class="pulse-dot" aria-hidden="true"></i>Open to AI / ML roles</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WORK — FEATURED LOOKS
+         ============================================================ -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <div class="sec-head__bar">
+            <span class="tag"><i class="tag__dot" aria-hidden="true"></i>01 — Selected systems</span>
+            <span class="tag tag--muted">04 flagship builds · 01 lab experiment</span>
+          </div>
+          <div class="sec-head__main">
+            <h2 class="sec-head__title" id="work-title">Systems that <em>show their work.</em></h2>
+            <p class="sec-head__lede">Four flagship builds — from a self-correcting RAG agent to a tokenizer-cost MCP server — plus one lab experiment. Real projects, explained through what they actually do.</p>
+          </div>
+        </header>
+
+        <div class="looks">
+          <!-- LOOK 01 — ReflectRAG -->
+          <article class="look reveal" id="project-reflect" aria-labelledby="p-reflect-title">
+            <header class="look__head">
+              <span class="look__no">Look 01</span>
+              <h3 class="look__title" id="p-reflect-title">ReflectRAG</h3>
+              <span class="look__cat">Grounded LLM systems</span>
+            </header>
+            <div class="look__body">
+              <div class="look__visual">
+                <div class="instrument instrument--rag" data-tilt>
+                  <div class="inst-bar"><span class="mono">ReflectRAG / control flow</span><span class="mono mono--dim">Illustrative flow</span></div>
+                  <div class="rag-stage" tabindex="0" role="region" aria-label="ReflectRAG control-flow diagram — scroll sideways on small screens">
+                    <canvas class="proj-canvas" data-vfx="rag" aria-hidden="true"></canvas>
+                    <svg class="rag-svg" viewBox="0 0 680 510" role="img" aria-labelledby="rag-svg-title rag-svg-desc">
+                      <title id="rag-svg-title">ReflectRAG self-correcting retrieval loop</title>
+                      <desc id="rag-svg-desc">A query is retrieved from ChromaDB, graded by an LLM judge, rewritten and retried when context is weak, then answered with cited sources.</desc>
+                      <defs>
+                        <marker id="arrow-dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="rgba(243,235,222,.32)"/></marker>
+                        <marker id="arrow-live" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ff7a35"/></marker>
+                        <pattern id="rag-grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="rgba(243,235,222,.06)" stroke-width="1"/></pattern>
+                      </defs>
+                      <rect x="0" y="0" width="680" height="510" fill="url(#rag-grid)"/>
+                      <g class="rag-edges" fill="none" stroke-linecap="round">
+                        <path class="rag-edge" data-edge="e-qr" d="M128 276 H176" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge" data-edge="e-rg" d="M298 276 H340" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge" data-edge="e-gg" d="M472 264 C506 254 496 154 520 154" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge" data-edge="e-gc" d="M590 118 V86" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge" data-edge="e-gw" d="M472 296 C506 306 478 392 498 392" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge" data-edge="e-wr" d="M498 408 H272 C248 408 237 392 237 362 V312" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge rag-edge--dashed" data-edge="e-ghost" d="M656 156 C668 186 668 232 656 258" marker-end="url(#arrow-dim)"/>
+                        <path class="rag-edge rag-edge--flow" data-edge="e-qr" d="M128 276 H176" marker-end="url(#arrow-live)"/>
+                        <path class="rag-edge rag-edge--flow" data-edge="e-rg" d="M298 276 H340" marker-end="url(#arrow-live)"/>
+                        <path class="rag-edge rag-edge--flow" data-edge="e-gg" d="M472 264 C506 254 496 154 520 154" marker-end="url(#arrow-live)"/>
+                        <path class="rag-edge rag-edge--flow" data-edge="e-gc" d="M590 118 V86" marker-end="url(#arrow-live)"/>
+                        <path class="rag-edge rag-edge--flow" data-edge="e-gw" d="M472 296 C506 306 478 392 498 392" marker-end="url(#arrow-live)"/>
+                        <path class="rag-edge rag-edge--flow" data-edge="e-wr" d="M498 408 H272 C248 408 237 392 237 362 V312" marker-end="url(#arrow-live)"/>
+                      </g>
+                      <text x="492" y="204" class="svg-label">relevant</text>
+                      <text x="318" y="434" class="svg-label">rewrite ↺ retrieve (max 2 retries)</text>
+                      <text x="655" y="204" class="svg-label svg-label--end" text-anchor="end">no evidence</text>
+                      <g class="rag-node" data-node="q" transform="translate(24 244)">
+                        <rect width="104" height="64" rx="14"/><text x="52" y="29" text-anchor="middle" class="node-title">QUERY</text><text x="52" y="46" text-anchor="middle" class="node-sub">user asks</text>
+                      </g>
+                      <g class="rag-node" data-node="r" transform="translate(176 244)">
+                        <rect width="122" height="64" rx="14"/><text x="61" y="29" text-anchor="middle" class="node-title">RETRIEVE</text><text x="61" y="46" text-anchor="middle" class="node-sub">ChromaDB · top-k</text>
+                      </g>
+                      <g class="rag-node rag-node--judge" data-node="g" transform="translate(340 238)">
+                        <rect width="132" height="76" rx="16"/><text x="66" y="33" text-anchor="middle" class="node-title">GRADE</text><text x="66" y="51" text-anchor="middle" class="node-sub">LLM-as-judge</text>
+                      </g>
+                      <g class="rag-node" data-node="gen" transform="translate(520 118)">
+                        <rect width="140" height="68" rx="14"/><text x="70" y="30" text-anchor="middle" class="node-title">GENERATE</text><text x="70" y="47" text-anchor="middle" class="node-sub">context only</text>
+                      </g>
+                      <g class="rag-node rag-node--cite" data-node="cite" transform="translate(520 28)">
+                        <rect width="140" height="58" rx="14"/><text x="70" y="26" text-anchor="middle" class="node-title">CITE</text><text x="70" y="43" text-anchor="middle" class="node-sub">source documents</text>
+                      </g>
+                      <g class="rag-node" data-node="w" transform="translate(498 360)">
+                        <rect width="152" height="64" rx="14"/><text x="76" y="29" text-anchor="middle" class="node-title">REWRITE</text><text x="76" y="46" text-anchor="middle" class="node-sub">transform query</text>
+                      </g>
+                      <g class="rag-fallback" data-node="fallback" transform="translate(496 256)">
+                        <rect width="170" height="58" rx="12"/><text x="85" y="25" text-anchor="middle" class="node-title">“I DON’T KNOW”</text><text x="85" y="43" text-anchor="middle" class="node-sub">grounded fallback</text>
+                      </g>
+                    </svg>
+                  </div>
+                  <div class="rag-console">
+                    <div class="rag-console__status"><span class="console-dot" aria-hidden="true"></span><span id="rag-status" aria-live="polite">Ready. Trace a query through the graph.</span></div>
+                    <button class="mini-btn" id="rag-run" type="button"><span class="mini-btn__icon" aria-hidden="true">▶</span><span>Trace a corrected path</span></button>
+                  </div>
+                </div>
+              </div>
+              <div class="look__copy">
+                <p class="look__tagline">A RAG assistant that checks its own evidence.</p>
+                <p class="look__desc">A LangGraph state machine — retrieve, grade, rewrite, generate — with an LLM-as-judge relevance grader that filters weak context and rewrites the query. Answers come only from retrieved documents, cite their sources, and fall back to “I don’t know” when the evidence isn’t there.</p>
+                <ul class="look__notes">
+                  <li><span class="mono">01</span><p>A hard cap of <strong>2 retries</strong> keeps the self-correction loop bounded.</p></li>
+                  <li><span class="mono">02</span><p>Persistent ChromaDB index with <strong>1,000-character chunks</strong> and 150-character overlap.</p></li>
+                  <li><span class="mono">03</span><p>Full-stack showcase streams each graph step to a React interface.</p></li>
+                </ul>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>Python</li><li>LangGraph</li><li>Gemini API</li><li>ChromaDB</li><li>FastAPI</li><li>React</li>
+                </ul>
+                <div class="look__actions">
+                  <a class="btn btn--ember btn--sm" href="https://reflectrag-demo.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                  <a class="link-arrow" href="https://github.com/sinanshereef/ReflectRAG-FullStack" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+                </div>
+                <p class="fineprint">Free-tier demo — the first query can take up to ~50 seconds if the backend is asleep.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- LOOK 02 — MalayalamTokenLens -->
+          <article class="look look--flip reveal" id="project-tokenlens" aria-labelledby="p-token-title">
+            <header class="look__head">
+              <span class="look__no">Look 02</span>
+              <h3 class="look__title" id="p-token-title">MalayalamTokenLens</h3>
+              <span class="look__cat">Language × infrastructure</span>
+            </header>
+            <div class="look__body">
+              <div class="look__visual">
+                <div class="instrument instrument--token" data-tilt>
+                  <div class="inst-bar"><span class="mono">MalayalamTokenLens / MCP</span><span class="mono mono--dim">Conceptual view</span></div>
+                  <div class="token-stage">
+                    <canvas class="proj-canvas" data-vfx="token" aria-hidden="true"></canvas>
+                    <div class="token-scan" aria-hidden="true"></div>
+                    <div class="token-headline">
+                      <span class="token-script" lang="ml">മലയാളം</span>
+                      <span class="token-eq" aria-hidden="true">≠</span>
+                      <span class="token-english">Malayalam</span>
+                    </div>
+                    <p class="token-sub">Same meaning. Very different token bill.</p>
+                    <div class="token-compare">
+                      <div class="token-row">
+                        <div class="token-row__label"><span class="mono">EN</span><strong>English</strong></div>
+                        <div class="token-chips"><span class="token-chip token-chip--solid">Malayalam</span></div>
+                        <span class="token-row__out">fewer pieces</span>
+                      </div>
+                      <div class="token-row">
+                        <div class="token-row__label"><span class="mono">ML</span><strong>Malayalam</strong></div>
+                        <div class="token-chips"><span class="token-chip">മ</span><span class="token-chip">ല</span><span class="token-chip">യാ</span><span class="token-chip">ളം</span></div>
+                        <span class="token-row__out">more pieces</span>
+                      </div>
+                    </div>
+                    <p class="token-note">Conceptual split; exact tokens depend on the tokenizer.</p>
+                    <div class="token-formula">
+                      <div><span class="mono">Token tax</span><strong>Malayalam cost ÷ English cost</strong></div>
+                      <div><span class="mono">Context impact</span><strong>How many messages still fit</strong></div>
+                    </div>
+                    <div class="token-tools">
+                      <span class="mono">4 MCP tools</span>
+                      <div class="tool-chips"><code>count_tokens</code><code>compare_tokenizers</code><code>token_tax</code><code>run_sample_benchmark</code></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="look__copy">
+                <p class="look__tagline">Making the hidden “token tax” on Malayalam visible.</p>
+                <p class="look__desc">LLMs bill and limit by tokens — and tokenizers trained mostly on English split Malayalam into more pieces. This FastMCP server measures that gap: four tools compare Malayalam and English token counts across tokenizers and report the cost multiplier and context-window impact.</p>
+                <ul class="look__notes">
+                  <li><span class="mono">01</span><p>MCP tools for counting, comparing, measuring <strong>token tax</strong>, and running sample benchmarks.</p></li>
+                  <li><span class="mono">02</span><p>Speaks <strong>tiktoken</strong> (o200k / cl100k), Hugging Face tokenizers, and a UTF-8 byte baseline.</p></li>
+                  <li><span class="mono">03</span><p>Honest scope: it measures token cost, not translation or model quality.</p></li>
+                </ul>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>Python</li><li>FastMCP</li><li>tiktoken</li><li>Hugging Face Tokenizers</li><li>Malayalam</li>
+                </ul>
+                <div class="look__actions">
+                  <a class="btn btn--ember btn--sm" href="https://github.com/sinanshereef/malayalam_tokenlens" target="_blank" rel="noopener noreferrer">Source &amp; setup <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                  <a class="link-arrow" href="mailto:sinanshareeff@gmail.com?subject=MalayalamTokenLens%20walkthrough">Ask about it <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- LOOK 03 — LoRAForge -->
+          <article class="look reveal" id="project-loraforge" aria-labelledby="p-lora-title">
+            <header class="look__head">
+              <span class="look__no">Look 03</span>
+              <h3 class="look__title" id="p-lora-title">LoRAForge</h3>
+              <span class="look__cat">Efficient fine-tuning</span>
+            </header>
+            <div class="look__body">
+              <div class="look__visual">
+                <div class="instrument instrument--lora" data-tilt>
+                  <div class="inst-bar"><span class="mono">LoRAForge / model adaptation</span><span class="mono mono--dim">4-bit · NF4</span></div>
+                  <div class="lora-stage">
+                    <canvas class="proj-canvas" data-vfx="lora" aria-hidden="true"></canvas>
+                    <div class="lora-scene" aria-hidden="true">
+                      <div class="lora-sheet lora-sheet--3"></div>
+                      <div class="lora-sheet lora-sheet--2"></div>
+                      <div class="lora-sheet lora-sheet--1"></div>
+                      <div class="lora-slab lora-slab--base">
+                        <span class="mono">Base model · frozen</span>
+                        <strong>Llama</strong>
+                        <span class="mono">4-bit NF4 weights</span>
+                      </div>
+                      <div class="lora-plus">+</div>
+                      <div class="lora-slab lora-slab--adapter">
+                        <span class="mono">Trained</span>
+                        <strong>LoRA</strong>
+                        <span class="mono">rank · alpha · targets</span>
+                      </div>
+                      <div class="lora-result"><span class="mono">= Adapted model</span></div>
+                    </div>
+                    <div class="lora-readout">
+                      <div class="lora-readout__copy"><span class="mono">Design goal</span><strong>Fine-tune Llama inside a free-tier T4 budget.</strong></div>
+                      <div class="lora-gauge" role="img" aria-label="Memory-aware training: fits a free-tier T4 GPU">
+                        <div class="lora-gauge__head"><span class="mono">VRAM budget</span><span class="mono">T4 free tier</span></div>
+                        <div class="lora-gauge__track"><i></i><b></b></div>
+                        <div class="lora-gauge__foot"><span>memory-aware</span><span>fits ✓</span></div>
+                      </div>
+                    </div>
+                    <div class="lora-facts">
+                      <span><i>01</i>gradient checkpointing</span>
+                      <span><i>02</i>8-bit optimizer</span>
+                      <span><i>03</i>Unsloth + PEFT</span>
+                      <span><i>04</i>Google Colab</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="look__copy">
+                <p class="look__tagline">Adapting a Llama model inside a free-tier GPU budget.</p>
+                <p class="look__desc">Fine-tuned an open-source Llama model with Unsloth using 4-bit NF4 quantization. LoRA rank, alpha, and target modules were tuned alongside gradient checkpointing and an 8-bit optimizer so training could fit on a free-tier T4 GPU.</p>
+                <ul class="look__notes">
+                  <li><span class="mono">01</span><p>Base weights stay frozen; only the <strong>LoRA adapters</strong> learn.</p></li>
+                  <li><span class="mono">02</span><p>Quantization, optimizer and checkpointing choices are treated as one memory system.</p></li>
+                  <li><span class="mono">03</span><p>Built to be reproducible on the hardware most people actually have.</p></li>
+                </ul>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>Python</li><li>Unsloth</li><li>PEFT</li><li>QLoRA</li><li>Hugging Face</li><li>Google Colab</li>
+                </ul>
+                <div class="look__actions">
+                  <a class="btn btn--ember btn--sm" href="mailto:sinanshareeff@gmail.com?subject=LoRAForge%20walkthrough">Ask for a walkthrough <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                </div>
+                <p class="fineprint">No public write-up yet — happy to walk through the setup.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- LOOK 04 — GridCast -->
+          <article class="look look--flip reveal" id="project-gridcast" aria-labelledby="p-grid-title">
+            <header class="look__head">
+              <span class="look__no">Look 04</span>
+              <h3 class="look__title" id="p-grid-title">GridCast</h3>
+              <span class="look__cat">Applied ML × API</span>
+            </header>
+            <div class="look__body">
+              <div class="look__visual">
+                <div class="instrument instrument--grid" data-tilt>
+                  <div class="inst-bar"><span class="mono">GridCast / podium probability API</span><span class="mono mono--dim">2014 — 2025 data</span></div>
+                  <div class="grid-stage">
+                    <div class="grid-track" aria-hidden="true">
+                      <canvas class="proj-canvas" data-vfx="grid" aria-hidden="true"></canvas>
+                      <svg viewBox="0 0 700 190" preserveAspectRatio="none">
+                        <path class="track-line track-line--base" d="M-20 158 C110 8 220 200 360 92 C470 4 560 120 720 28"/>
+                        <path class="track-line track-line--live" d="M-20 158 C110 8 220 200 360 92 C470 4 560 120 720 28"/>
+                      </svg>
+                      <div class="grid-lights"><i></i><i></i><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="grid-metrics">
+                      <div><span class="mono">Train</span><strong>2014 — 2023</strong></div>
+                      <div><span class="mono">Time-based test</span><strong>2024 — 2025</strong></div>
+                      <div><span class="mono">Model</span><strong>Random Forest</strong></div>
+                    </div>
+                    <div class="api-card">
+                      <div class="api-card__head">
+                        <span class="mono">REST / predict</span>
+                        <span class="api-live"><i aria-hidden="true"></i>API</span>
+                      </div>
+                      <div class="api-tabs" role="tablist" aria-label="GridCast API endpoints">
+                        <button class="api-tab is-active" id="api-tab-single" type="button" role="tab" aria-selected="true" aria-controls="api-code" data-api="single">POST /predict</button>
+                        <button class="api-tab" id="api-tab-race" type="button" role="tab" aria-selected="false" aria-controls="api-code" data-api="race" tabindex="-1">POST /predict-race</button>
+                        <button class="api-tab" id="api-tab-file" type="button" role="tab" aria-selected="false" aria-controls="api-code" data-api="file" tabindex="-1">POST /predict-file</button>
+                      </div>
+                      <pre class="api-code" id="api-code" role="tabpanel" aria-live="polite" tabindex="0"><code>POST /predict
+# body: one driver + starting grid slot
+
+→ 200 OK · podium probability for one driver</code></pre>
+                      <p class="api-note" id="api-note">One driver + grid slot → podium probability. Swagger docs live in the repo.</p>
+                    </div>
+                    <div class="grid-features">
+                      <span class="mono">Features</span>
+                      <span>starting grid</span><span>driver form · last 5</span><span>team form · last 5</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="look__copy">
+                <p class="look__tagline">From starting grid to podium probability.</p>
+                <p class="look__desc">A FastAPI service that predicts a driver’s podium probability with a Random Forest, using grid position plus recent driver and team form from 2014–2025 race data. It is evaluated the way races actually happen: learn from the past, test on 2024–2025.</p>
+                <ul class="look__notes">
+                  <li><span class="mono">01</span><p>Three prediction routes: <strong>single driver</strong>, full race grid, or CSV upload.</p></li>
+                  <li><span class="mono">02</span><p>Rolling form features are shifted so a race never sees its own result.</p></li>
+                  <li><span class="mono">03</span><p>Time-based evaluation avoids the optimism of a random split.</p></li>
+                </ul>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>Python</li><li>FastAPI</li><li>Scikit-learn</li><li>Random Forest</li><li>Pydantic</li><li>Docker</li>
+                </ul>
+                <div class="look__actions">
+                  <a class="btn btn--ember btn--sm" href="https://github.com/sinanshereef/GridCast" target="_blank" rel="noopener noreferrer">Source &amp; API docs <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- ENCORE / LAB -->
+        <aside class="lab reveal" aria-labelledby="lab-title">
+          <div class="lab__visual" aria-hidden="true">
+            <canvas class="proj-canvas" data-vfx="wax" aria-hidden="true"></canvas>
+            <span class="lab__tag mono">Encore / Lab 05</span>
+            <svg class="wax-pose" viewBox="0 0 260 440">
+              <g class="wax-glow"><circle cx="130" cy="58" r="34"/></g>
+              <g class="wax-lines">
+                <line x1="130" y1="88" x2="130" y2="238"/>
+                <g class="wax-arm wax-arm--l"><line x1="122" y1="128" x2="66" y2="172"/><line x1="66" y1="172" x2="106" y2="100"/></g>
+                <g class="wax-arm wax-arm--r"><line x1="138" y1="128" x2="196" y2="160"/><line x1="196" y1="160" x2="168" y2="94"/></g>
+                <g class="wax-leg wax-leg--l"><line x1="130" y1="238" x2="86" y2="326"/><line x1="86" y1="326" x2="104" y2="414"/></g>
+                <g class="wax-leg wax-leg--r"><line x1="130" y1="238" x2="174" y2="326"/><line x1="174" y1="326" x2="154" y2="414"/></g>
+              </g>
+              <g class="wax-joints">
+                <circle cx="130" cy="58" r="30" class="wax-head"/>
+                <circle cx="130" cy="124" r="6"/><circle cx="130" cy="180" r="6"/><circle cx="130" cy="238" r="6"/>
+                <circle cx="66" cy="172" r="6"/><circle cx="106" cy="100" r="6"/>
+                <circle cx="196" cy="160" r="6"/><circle cx="168" cy="94" r="6"/>
+                <circle cx="86" cy="326" r="6"/><circle cx="104" cy="414" r="6"/>
+                <circle cx="174" cy="326" r="6"/><circle cx="154" cy="414" r="6"/>
+              </g>
+            </svg>
+            <span class="lab__stamp">Freeze!</span>
+          </div>
+          <div class="lab__copy">
+            <span class="tag"><i class="tag__dot" aria-hidden="true"></i>Lab experiment · Play</span>
+            <h3 id="lab-title">Wax Museum Challenge</h3>
+            <p>A two-player, real-time pose game: mimic the pose on screen and freeze before the timer ends. MediaPipe Pose and Hand Tracking score how closely each player matches it.</p>
+            <ul class="tags" aria-label="Technologies used">
+              <li>Python</li><li>MediaPipe</li><li>OpenCV</li><li>Pygame</li>
+            </ul>
+          </div>
+          <div class="lab__action">
+            <a class="circle-link" href="https://github.com/sinanshereef/Wax-Museum-Challenge" target="_blank" rel="noopener noreferrer" aria-label="View source — Wax Museum Challenge on GitHub"><span>View source</span><b aria-hidden="true">↗</b></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STORY
+         ============================================================ -->
+    <section class="section story" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <div class="sec-head__bar">
+            <span class="tag"><i class="tag__dot" aria-hidden="true"></i>02 — The story</span>
+            <span class="tag tag--muted">Human first · Engineer always</span>
+          </div>
+          <div class="sec-head__main">
+            <h2 class="sec-head__title" id="about-title">Reliable is a <em>feature.</em></h2>
+          </div>
+        </header>
+
+        <div class="story__grid">
+          <div class="story__art">
+            <span class="story__ghost" aria-hidden="true">human</span>
+            <figure class="story__main reveal">
+              <img src="assets/images/portrait-greenery.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Sinan seated outdoors among green leaves, wearing a black sweater and glasses.">
+              <figcaption class="mono">Fig. 02 — Outdoors, in thought</figcaption>
+            </figure>
+            <figure class="story__print reveal" data-parallax="0.06">
+              <img src="assets/images/portrait-monochrome.webp" width="896" height="1152" loading="lazy" decoding="async" alt="Black and white low-key portrait of Sinan in a suit, hand resting on his chin.">
+              <figcaption><span class="mono">Low light</span><span>2026</span></figcaption>
+            </figure>
+            <div class="story__seal" aria-hidden="true">
+              <svg viewBox="0 0 200 200">
+                <defs><path id="seal-arc-2" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+                <circle cx="100" cy="100" r="86" fill="currentColor"/>
+                <text><textPath href="#seal-arc-2" startOffset="0%">HUMAN FIRST • ENGINEER ALWAYS • SINAN SHEREEF • </textPath></text>
+                <path d="M100 84v32M84 100h32M88.5 88.5l23 23M111.5 88.5l-23 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none" class="seal-star"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="story__copy">
+            <p class="story__lead reveal">I’m Sinan, a Computer Science graduate from Kerala who builds AI systems that stay useful after the demo.</p>
+            <p class="reveal">My work sits between the model and the people who depend on it: retrieval that knows its limits, fine-tunes that respect a GPU budget, tokenizer tools that expose who pays for every word, and APIs that answer clearly.</p>
+            <p class="reveal">I graduated in 2025 from Indira Gandhi Institute of Engineering and Technology, Kothamangalam, with no arrears. I’m currently an AI Intern at Saasvaap Techies; before that, I spent nine months at Luminar Technolab building ML models, real-time computer-vision apps, and dashboards.</p>
+            <dl class="story__facts reveal" aria-label="Quick facts">
+              <div><dt class="mono">Base</dt><dd>Mannar, Alappuzha · Kerala, India</dd></div>
+              <div><dt class="mono">Degree</dt><dd>B.Tech CSE, 2025 · No arrears</dd></div>
+              <div><dt class="mono">Now</dt><dd>AI Intern @ Saasvaap Techies</dd></div>
+            </dl>
+            <p class="story__sign reveal"><span class="story__sign-name">Sinan Shereef</span><span class="mono">AI / ML Engineer — Kerala</span></p>
+          </div>
+        </div>
+
+        <div class="principles" role="group" aria-label="How I build">
+          <article class="principle reveal">
+            <span class="principle__no mono">P.01</span>
+            <h3>Ground before generating.</h3>
+            <p>A confident answer without evidence is a liability. I’d rather a system say “I don’t know” than invent a source.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__no mono">P.02</span>
+            <h3>Bound every loop.</h3>
+            <p>Self-correction only helps if it stops. Reflection loops need hard retry caps, clear exit conditions, and a fallback.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__no mono">P.03</span>
+            <h3>Test on the future.</h3>
+            <p>Random splits flatter time-series models. GridCast learns from the past and is judged on the 2024–2025 seasons.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__no mono">P.04</span>
+            <h3>Make the invisible visible.</h3>
+            <p>Token costs, retrieval grades, model trade-offs — I build tools and interfaces that show what the system is doing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic ticker — a breath between the human story and the night gallery -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__rail">
+        <div class="ticker__track">
+          <div class="ticker__inner">
+            <span class="ticker__item">Grounded <em>RAG</em></span><i>✦</i>
+            <span class="ticker__item">Bounded <em>loops</em></span><i>✦</i>
+            <span class="ticker__item">Token-<em>aware</em></span><i>✦</i>
+            <span class="ticker__item">Fine-tunes on a <em>free-tier T4</em></span><i>✦</i>
+            <span class="ticker__item">Time-based <em>evaluation</em></span><i>✦</i>
+            <span class="ticker__item">Computer <em>vision</em></span><i>✦</i>
+            <span class="ticker__item">Kerala, <em>India</em></span><i>✦</i>
+            <span class="ticker__item">Open to <em>AI / ML roles</em></span><i>✦</i>
+          </div>
+          <div class="ticker__inner">
+            <span class="ticker__item">Grounded <em>RAG</em></span><i>✦</i>
+            <span class="ticker__item">Bounded <em>loops</em></span><i>✦</i>
+            <span class="ticker__item">Token-<em>aware</em></span><i>✦</i>
+            <span class="ticker__item">Fine-tunes on a <em>free-tier T4</em></span><i>✦</i>
+            <span class="ticker__item">Time-based <em>evaluation</em></span><i>✦</i>
+            <span class="ticker__item">Computer <em>vision</em></span><i>✦</i>
+            <span class="ticker__item">Kerala, <em>India</em></span><i>✦</i>
+            <span class="ticker__item">Open to <em>AI / ML roles</em></span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         LOOKBOOK (always a dark gallery, both themes)
+         ============================================================ -->
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="container">
+        <div class="sec-head__bar reveal">
+          <span class="tag tag--night"><i class="tag__dot" aria-hidden="true"></i>03 — Lookbook</span>
+          <span class="tag tag--night tag--muted">05 frames · Off duty</span>
+        </div>
+        <div class="lookbook__head reveal">
+          <h2 class="sec-head__title" id="lookbook-title">Off the <em>clock.</em></h2>
+          <div class="lookbook__side">
+            <p>Five frames between builds — same person, different light. Drag, swipe or use the arrows.</p>
+            <div class="lb-nav">
+              <button class="circle-btn circle-btn--night" id="lb-prev" type="button" aria-label="Previous frames"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button class="circle-btn circle-btn--night" id="lb-next" type="button" aria-label="Next frames"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lb" id="lookbook-rail" tabindex="0" role="region" aria-label="Lookbook — off the clock portrait gallery. Scroll or drag horizontally.">
+        <div class="lb__track">
+          <figure class="lb-card lb-card--cover">
+            <div class="lb-card__frame lb-card__compose">
+              <span class="lb-card__watermark" aria-hidden="true">S</span>
+              <span class="lb-card__issue mono" aria-hidden="true">Issue 01 — Cover</span>
+              <img src="assets/images/portrait-studio-cutout.webp" width="386" height="1084" loading="lazy" decoding="async" alt="Full-length studio portrait of Sinan Shereef in a black suit with a glass tie, hand on chin.">
+              <span class="lb-card__compose-foot mono" aria-hidden="true">Human ↔ Machine</span>
+            </div>
+            <figcaption><span class="mono lb-card__idx">00</span><span class="lb-card__name">The cover</span><span class="mono lb-card__meta">Studio · 2026</span></figcaption>
+          </figure>
+          <figure class="lb-card">
+            <div class="lb-card__frame">
+              <img src="assets/images/portrait-cafe.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Sinan in glasses and a black sweater, looking away at a cafe.">
+            </div>
+            <figcaption><span class="mono lb-card__idx">01</span><span class="lb-card__name">In thought</span><span class="mono lb-card__meta">Café window</span></figcaption>
+          </figure>
+          <figure class="lb-card lb-card--drop">
+            <div class="lb-card__frame">
+              <img src="assets/images/portrait-greenery.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Sinan seated outdoors among green leaves, wearing a black sweater and glasses.">
+            </div>
+            <figcaption><span class="mono lb-card__idx">02</span><span class="lb-card__name">Outdoors</span><span class="mono lb-card__meta">Between builds</span></figcaption>
+          </figure>
+          <figure class="lb-card">
+            <div class="lb-card__frame">
+              <img src="assets/images/portrait-monochrome.webp" width="896" height="1152" loading="lazy" decoding="async" alt="Black and white low-key portrait of Sinan in a suit, hand resting on his chin.">
+            </div>
+            <figcaption><span class="mono lb-card__idx">03</span><span class="lb-card__name">Low light</span><span class="mono lb-card__meta">Studio noir</span></figcaption>
+          </figure>
+          <figure class="lb-card lb-card--drop">
+            <div class="lb-card__frame">
+              <img src="assets/images/portrait-terrace.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Sinan in a beige knit polo sitting on a bench beside greenery.">
+            </div>
+            <figcaption><span class="mono lb-card__idx">04</span><span class="lb-card__name">Slow afternoon</span><span class="mono lb-card__meta">Off the clock</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container lookbook__foot">
+        <span class="mono lb-count" id="lb-count">01 / 05</span>
+        <div class="lb-progress" aria-hidden="true"><i id="lb-progress"></i></div>
+        <span class="mono lb-hint">Drag · Swipe · ← →</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CREDITS — EXPERIENCE, EDUCATION & TOOLKIT
+         ============================================================ -->
+    <section class="section credits" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <div class="sec-head__bar">
+            <span class="tag"><i class="tag__dot" aria-hidden="true"></i>04 — The credits</span>
+            <span class="tag tag--muted">Two internships · One clear direction</span>
+          </div>
+          <div class="sec-head__main">
+            <h2 class="sec-head__title" id="experience-title">From data to <em>delivery.</em></h2>
+            <p class="sec-head__lede">Two internships across the AI lifecycle — cleaning messy data, training and evaluating models, and turning outputs into something people can actually use.</p>
+          </div>
+        </header>
+
+        <div class="credits__grid">
+          <div class="roles">
+            <article class="role reveal">
+              <div class="role__meta"><span class="mono">Now — Present</span><span class="pill pill--ember">Current</span></div>
+              <h3>AI Intern</h3>
+              <p class="role__company">Saasvaap Techies</p>
+              <p class="role__desc">Currently an AI Intern at Saasvaap Techies, building on a nine-month data science internship across machine learning, computer vision and LLM systems.</p>
+            </article>
+
+            <article class="role reveal">
+              <div class="role__meta"><span class="mono">Jul 2025 — Mar 2026</span><span class="pill">9 months</span></div>
+              <h3>Data Science Intern</h3>
+              <p class="role__company">Luminar Technolab · Kochi, Kerala</p>
+              <ul class="role__list">
+                <li>Trained in Python, Advanced Python, SQL and EDA, applying them to real-world structured and unstructured datasets.</li>
+                <li>Built and deployed ML and deep-learning models end to end: collection, preprocessing, feature engineering, training, evaluation and deployment.</li>
+                <li>Developed real-time computer-vision applications for object detection and tracking with OpenCV, MediaPipe and YOLO.</li>
+                <li>Created interactive Streamlit and Power BI dashboards that turned model outputs into stakeholder-ready reports.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools used at Luminar Technolab">
+                <li>Python</li><li>SQL</li><li>OpenCV</li><li>MediaPipe</li><li>YOLO</li><li>Streamlit</li><li>Power BI</li>
+              </ul>
+            </article>
+          </div>
+
+          <aside class="diplomas" aria-label="Education, certification and résumé">
+            <article class="diploma reveal">
+              <div class="diploma__head"><span class="mono">Education / B.Tech</span><span class="diploma__mark" aria-hidden="true">✦</span></div>
+              <h3>Computer Science Engineering</h3>
+              <p class="diploma__place">Indira Gandhi Institute of Engineering and Technology, Kothamangalam</p>
+              <div class="diploma__meta"><span class="mono">Graduated 2025</span><span class="pill pill--ember">No arrears</span></div>
+              <p class="diploma__small"><span class="mono">Coursework</span> Machine Learning · Neural Networks · Data Structures &amp; Algorithms · Data Visualization · Python</p>
+            </article>
+
+            <article class="diploma diploma--cert reveal">
+              <div class="diploma__head"><span class="mono">Certification</span><span class="diploma__mark" aria-hidden="true">✦</span></div>
+              <h3>Advanced Diploma in Artificial Intelligence &amp; Machine Learning</h3>
+              <p class="diploma__place">Skill Development Council Canada</p>
+            </article>
+
+            <a class="diploma diploma--resume reveal" href="resume/Sinan_Shereef_Resume.pdf" download="Sinan_Shereef_Resume.pdf">
+              <span class="mono">One-page PDF · updated with current role</span>
+              <strong>Take the résumé with you</strong>
+              <span class="diploma__arrow" aria-hidden="true">↓</span>
+            </a>
+          </aside>
+        </div>
+
+        <div class="kit">
+          <div class="kit__head reveal">
+            <span class="tag"><i class="tag__dot" aria-hidden="true"></i>Toolkit / Hands-on</span>
+            <h3>The stack behind <em>the systems.</em></h3>
+          </div>
+          <div class="kit__rows">
+            <div class="kit__row reveal">
+              <div class="kit__label"><span class="mono">01</span><h4>Generative AI &amp; LLMs</h4></div>
+              <ul class="kit__items"><li>RAG</li><li>Corrective RAG</li><li>LangChain</li><li>LangGraph</li><li>MCP (FastMCP)</li><li>LoRA / QLoRA</li><li>PEFT</li><li>Unsloth</li><li>Prompt Engineering</li><li>Hugging Face Transformers</li><li>Gemini API</li><li>Ollama</li><li>ChromaDB</li><li>Embeddings</li><li>FAISS</li></ul>
+            </div>
+            <div class="kit__row reveal">
+              <div class="kit__label"><span class="mono">02</span><h4>ML &amp; Deep Learning</h4></div>
+              <ul class="kit__items"><li>Scikit-learn</li><li>TensorFlow</li><li>Random Forest</li><li>Regression</li><li>Classification</li><li>Feature Engineering</li><li>CNN</li><li>LSTM</li><li>Transfer Learning</li><li>NLP</li><li>SVM</li><li>KNN</li></ul>
+            </div>
+            <div class="kit__row reveal">
+              <div class="kit__label"><span class="mono">03</span><h4>Computer Vision</h4></div>
+              <ul class="kit__items"><li>OpenCV</li><li>YOLOv8</li><li>MediaPipe</li><li>Tesseract OCR</li></ul>
+            </div>
+            <div class="kit__row reveal">
+              <div class="kit__label"><span class="mono">04</span><h4>Programming &amp; Backend</h4></div>
+              <ul class="kit__items"><li>Python</li><li>SQL</li><li>FastAPI</li><li>REST APIs</li><li>Pydantic</li><li>Git</li><li>GitHub</li></ul>
+            </div>
+            <div class="kit__row reveal">
+              <div class="kit__label"><span class="mono">05</span><h4>Data &amp; Visualization</h4></div>
+              <ul class="kit__items"><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li><li>Power BI</li><li>Streamlit</li></ul>
+            </div>
+            <div class="kit__row reveal">
+              <div class="kit__label"><span class="mono">06</span><h4>Tools</h4></div>
+              <ul class="kit__items"><li>Jupyter Notebook</li><li>Google Colab</li><li>Kaggle</li><li>VS Code</li><li>Claude Code</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT — OPEN CHANNEL
+         ============================================================ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__bg" aria-hidden="true">
+        <img src="assets/images/backdrop-contact.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="">
+        <span class="contact__fade"></span>
+      </div>
+      <div class="container contact__inner">
+        <div class="sec-head__bar reveal">
+          <span class="tag tag--night"><i class="tag__dot" aria-hidden="true"></i>05 — Open channel</span>
+          <span class="tag tag--night tag--muted">Based in Kerala · Open to opportunities</span>
+        </div>
+
+        <h2 class="contact__title reveal" id="contact-title">Let’s make something <em>that works.</em></h2>
+
+        <div class="contact__grid">
+          <div class="contact__copy">
+            <p class="reveal">I’m open to AI / ML Engineer roles and applied-AI projects. If you’re working on retrieval, agents, fine-tuning, computer vision, or an ML service that needs to ship — I’d like to hear about it.</p>
+            <div class="contact__email-row reveal">
+              <a class="contact__email" href="mailto:sinanshareeff@gmail.com">sinanshareeff@gmail.com <span aria-hidden="true">↗</span></a>
+              <button class="copy-btn" id="copy-email" type="button" data-copy="sinanshareeff@gmail.com"><span class="copy-btn__icon" aria-hidden="true"></span><span class="copy-btn__text">Copy email</span></button>
+            </div>
+            <dl class="contact__meta reveal">
+              <div><dt class="mono">Location</dt><dd>Mannar, Alappuzha, Kerala</dd></div>
+              <div><dt class="mono">Phone</dt><dd><a href="tel:+916282567342">+91 62825 67342</a></dd></div>
+              <div><dt class="mono">Status</dt><dd><span class="status-dot" aria-hidden="true"></span>Open to AI / ML Engineer roles</dd></div>
+            </dl>
+          </div>
+
+          <aside class="routes reveal" aria-label="Quick links">
+            <span class="mono routes__head">Quick routes</span>
+            <a class="route" href="resume/Sinan_Shereef_Resume.pdf" download="Sinan_Shereef_Resume.pdf">
+              <span class="route__no mono">01</span>
+              <span class="route__copy"><small class="mono">PDF · one page</small><strong>Download résumé</strong></span>
+              <span class="route__arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="route" href="https://www.linkedin.com/in/sinanshereef" target="_blank" rel="noopener noreferrer">
+              <span class="route__no mono">02</span>
+              <span class="route__copy"><small class="mono">LinkedIn</small><strong>/in/sinanshereef</strong></span>
+              <span class="route__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="route" href="https://github.com/sinanshereef" target="_blank" rel="noopener noreferrer">
+              <span class="route__no mono">03</span>
+              <span class="route__copy"><small class="mono">GitHub</small><strong>@sinanshereef</strong></span>
+              <span class="route__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="route" href="https://www.kaggle.com/sinanshereef" target="_blank" rel="noopener noreferrer">
+              <span class="route__no mono">04</span>
+              <span class="route__copy"><small class="mono">Kaggle</small><strong>@sinanshereef</strong></span>
+              <span class="route__arrow" aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <p>AI / ML engineer building systems that <em>show their work.</em></p>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <a href="#work">Work</a><a href="#about">Story</a><a href="#lookbook">Lookbook</a><a href="#experience">Credits</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">Sinan <em>Shereef</em></div>
+      <div class="site-footer__bottom">
+        <span>© <span id="year">2026</span> Sinan Shereef · Built from scratch — no template.</span>
+        <span class="site-footer__time"><i aria-hidden="true"></i>KERALA, INDIA · <span id="ist-clock">--:--:--</span> IST</span>
+        <a class="site-footer__top-link" href="#home">Back to cover <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="hero-vfx.js" defer></script>
+  <script src="project-vfx.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
